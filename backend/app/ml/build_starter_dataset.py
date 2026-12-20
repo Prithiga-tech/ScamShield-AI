@@ -1,11 +1,3 @@
-"""Builds data/starter_dataset.csv.
-
-PROVENANCE: every message below was written by hand (by the assistant that generated this project) as
-SYNTHETIC examples modelled on commonly reported scam / legitimate notification styles. None were scraped from
-real users, and no real phone numbers, names or accounts are included. The set is deliberately small, so any
-metric computed from it is only a smoke test of the pipeline, not evidence of real-world accuracy.
-Replace/extend it with a licensed public corpus (e.g. UCI SMS Spam Collection) for a stronger evaluation.
-"""
 from pathlib import Path
 import pandas as pd
 
