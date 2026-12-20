@@ -1,8 +1,42 @@
-# ScamShield AI
+#  ScamShield AI
 
-Explainable scam and phishing decision support. FastAPI + scikit-learn backend, React + Vite + TypeScript + Tailwind frontend, SQLite history, OCR for screenshots, PDF reports.
+### Explainable AI-powered Scam & Phishing Detection Platform
 
-**What the score means:** the 0-100 value is a *heuristic risk score* (60% transparent rules + 40% ML model). It is **not** a calibrated probability, and the app never says a message is definitely safe or fraudulent. Links are analysed as text and are **never opened**.
+ScamShield AI is a full-stack cybersecurity project that helps users assess suspicious messages and URLs using machine learning and transparent rule-based analysis.
+
+It combines a **FastAPI backend**, **scikit-learn machine learning**, and a **React + TypeScript frontend** to provide risk indicators, explainable findings, recommendations, and downloadable PDF reports.
+
+###  Key Features
+
+- **Message Analysis:** Detects suspicious language, urgency, impersonation, payment requests, and other scam indicators.
+- **URL Risk Analysis:** Examines URL characteristics without opening or visiting the link.
+- **Screenshot Analysis:** Extracts text from uploaded screenshots using OCR for further review.
+- **Explainable Results:** Displays detected indicators, evidence, and score components.
+- **Machine Learning:** Uses TF-IDF features and Logistic Regression for text classification.
+- **Case History:** Stores analysis results locally using SQLite.
+- **PDF Reports:** Generates downloadable reports for analysed cases.
+- **Dashboard:** Displays analysis activity and model evaluation information.
+
+###  Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript, Vite, Tailwind CSS |
+| Backend | Python, FastAPI |
+| Machine Learning | scikit-learn, TF-IDF, Logistic Regression |
+| Database | SQLite |
+| Screenshot Processing | OCR, Tesseract |
+| Reporting | PDF generation |
+
+###  Responsible Risk Assessment
+
+The displayed score ranges from 0 to 100 and is a **heuristic risk score**, combining 60% rule-based analysis and 40% machine learning.
+
+It is not a calibrated probability and should not be interpreted as a definitive verdict. A low score does not guarantee safety, and a high score does not independently prove fraud.
+
+**Privacy-conscious design:** URLs are analysed as text and are never opened by the application.
+
+---
 
 ## Prerequisites (Windows)
 - Python 3.13 (`py -3.13 --version`)
@@ -89,3 +123,7 @@ Everything runs locally. History keeps score, findings and a 160-character excer
 | `pip install` fails on Python 3.13 | `pip install --upgrade pip`, retry, and note the package name |
 | OCR unavailable | Install Tesseract, or set `TESSERACT_CMD=C:\Program Files\Tesseract-OCR\tesseract.exe` in `backend\.env` |
 | Model load error after upgrading scikit-learn | Retrain with `python -m app.ml.train` |
+
+## By
+- Prithiga-tech
+- Nithya
