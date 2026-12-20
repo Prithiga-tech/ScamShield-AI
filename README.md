@@ -124,6 +124,6 @@ Everything runs locally. History keeps score, findings and a 160-character excer
 | OCR unavailable | Install Tesseract, or set `TESSERACT_CMD=C:\Program Files\Tesseract-OCR\tesseract.exe` in `backend\.env` |
 | Model load error after upgrading scikit-learn | Retrain with `python -m app.ml.train` |
 
-## By
+## Project Team
 - Prithiga-tech
 - Nithya
