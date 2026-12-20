@@ -1,0 +1,76 @@
+{
+  "status": "evaluated",
+  "trained_at": "2026-10-28T06:43:24.302071+00:00",
+  "sklearn_version": "1.9.1",
+  "dataset": {
+    "path": "starter_dataset.csv",
+    "n_total": 94,
+    "n_train": 70,
+    "n_test": 24,
+    "class_counts": {
+      "1": 47,
+      "0": 47
+    },
+    "provenance": "Small synthetic hand-written starter set; see app/ml/build_starter_dataset.py"
+  },
+  "split": {
+    "method": "stratified train_test_split",
+    "test_size": 0.25,
+    "random_state": 42
+  },
+  "serving_model": "logistic_regression",
+  "cross_validation_on_train": {
+    "logistic_regression": {
+      "cv_precision_mean": 0.8464,
+      "cv_recall_mean": 0.8,
+      "cv_f1_mean": 0.7981,
+      "cv_f1_std": 0.1105
+    },
+    "linear_svm": {
+      "cv_precision_mean": 0.85,
+      "cv_recall_mean": 0.8286,
+      "cv_f1_mean": 0.8133,
+      "cv_f1_std": 0.1222
+    }
+  },
+  "test_metrics": {
+    "n_samples": 24,
+    "accuracy": 0.8333,
+    "precision": 0.8333,
+    "recall": 0.8333,
+    "f1": 0.8333,
+    "false_positive_rate": 0.1667,
+    "confusion_matrix": {
+      "tn": 10,
+      "fp": 2,
+      "fn": 2,
+      "tp": 10
+    },
+    "roc_auc": 0.8958,
+    "brier_score": 0.1455
+  },
+  "test_metrics_linear_svm": {
+    "n_samples": 24,
+    "accuracy": 0.8333,
+    "precision": 0.8333,
+    "recall": 0.8333,
+    "f1": 0.8333,
+    "false_positive_rate": 0.1667,
+    "confusion_matrix": {
+      "tn": 10,
+      "fp": 2,
+      "fn": 2,
+      "tp": 10
+    },
+    "roc_auc": 0.8958
+  },
+  "calibration": {
+    "validated": false,
+    "note": "Probabilities are NOT calibrated. With a test set this small, calibration cannot be validated. Treat model output as a risk indicator."
+  },
+  "limitations": [
+    "Tiny synthetic dataset: metrics have wide uncertainty and likely overstate real-world performance.",
+    "Test set contains the same writing style as training data.",
+    "Tamil-English coverage is limited to a few dozen hand-written examples."
+  ]
+}

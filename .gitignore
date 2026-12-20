@@ -1,0 +1,32 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor and operating system
+.DS_Store
+Thumbs.db
