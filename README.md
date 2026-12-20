@@ -33,23 +33,21 @@ The platform analyzes submitted content and explains the indicators contributing
 
 ## Application Preview
 
-<!-- Add your actual application screenshots below -->
-
 ### Dashboard
 
-<!-- ![ScamShield AI Dashboard](docs/images/dashboard.png) -->
+<img width="1897" height="741" alt="Screenshot 2026-12-20 165705" src="https://github.com/user-attachments/assets/26c0520f-709a-48f1-8aca-e6e2e37af3a2" />
 
 ### Message Analysis
 
-<!-- ![Message Analysis](docs/images/message-analysis.png) -->
+<img width="1890" height="837" alt="Screenshot 2026-12-20 165847" src="https://github.com/user-attachments/assets/ed889976-dbcf-41a4-b9f2-99536e5969cc" />
 
 ### URL Analysis
 
-<!-- ![URL Analysis](docs/images/url-analysis.png) -->
+<img width="1897" height="860" alt="Screenshot 2026-12-20 170001" src="https://github.com/user-attachments/assets/cdd33d6f-e557-4c65-926e-b93de271a678" />
 
 ### Screenshot Analysis
 
-<!-- ![Screenshot Analysis](docs/images/screenshot-analysis.png) -->
+<img width="1732" height="477" alt="Screenshot 2026-12-20 170051" src="https://github.com/user-attachments/assets/5316384b-908f-4fdf-b428-45bd0f469648" />
 
 ## How It Works
 
@@ -139,7 +137,8 @@ ScamShieldAI/
 │
 ├── docs/
 │   └── DOCUMENTATION.md
-│
+│   |--- Screenshots
+|
 ├── README.md
 ├── .gitignore
 └── LICENSE
